@@ -1,3 +1,5 @@
+
+
 # fingerprint-browser
 
 一个强大的多浏览器环境管理工具,专注于浏览器指纹管理、状态保存和反检测功能。
@@ -74,6 +76,7 @@ src/
 ├── client/         # React 前端
 ├── middleware/     # Express 中间件
 ├── routes/         # API 路由
+├── services/       # 业务服务
 ├── types/          # TypeScript 类型
 └── utils/          # 工具函数
 ```
@@ -132,4 +135,3 @@ npm run build
 ## 📄 许可证
 
 MIT License - 详见 [LICENSE](LICENSE) 文件
-
